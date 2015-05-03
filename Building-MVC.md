@@ -6,7 +6,7 @@
 
 # Install DNVM
 Paste this into powershell and watch as it installs dnvm, dnx & dnu. 
-    &{$Branch='dev';iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/aspnet/Home/dev/dnvminstall.ps1'))}
+   >  &{$Branch='dev';iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/aspnet/Home/dev/dnvminstall.ps1'))}
 
 ## Getting the Code
 Open git shell
