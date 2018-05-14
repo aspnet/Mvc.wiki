@@ -34,6 +34,18 @@ Indicates an issue, which represents an incorrect behavior of the framework.
 #### enhancement
 Indicates an issue, which represents introduction of a new behavior.
 
+#### discussion
+Indicates that the issue represents a discussion around certain topic, usually aimed to make certain decision
+
+#### docs
+Indicates that the work involved is related to documentation.
+
+#### duplicate
+Applied to issues, which represent same work as some other issue already does.
+
+#### external
+Indicates, that the cause for the observed behavior is not related to the code in this repository and is because of some other factor.
+
 ## Costing
 The following labels are used to cost the issues in terms of how big or small the work involved is
 
