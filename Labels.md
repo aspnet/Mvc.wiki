@@ -15,6 +15,9 @@ Applied to the issues to indicate that the observed behavior is actually intenti
 #### 1 - Ready
 Indicates that all the necessary information about how to proceed further has been collected, and the issue is ready to be handled.
 
+#### up-for-grabs
+Issues with this label are available for the community members to handle.
+
 #### needs design
 Indicates that a design for the solution is required
 
