@@ -3,8 +3,11 @@ A variety of labels is used in this repo to represent different states and conce
 ## State management
 The following labels represent the state workflow of an issue:
 
-### Investigate
+#### Investigate
 Assigned to the issues which require investigation, and it's not clear how the team will proceed further. State of the issue will potentially be clarified after the investigation is done.
+
+#### by design
+Applied to the issues to indicate that the observed behavior is actually intentional. Hence the behavior is by-design.
 
 #### 1 - Ready
 Indicates that all the necessary information about how to proceed further has been collected, and the issue is ready to be handled.
@@ -30,4 +33,25 @@ Indicates an issue, which represents an incorrect behavior of the framework.
 
 #### enhancement
 Indicates an issue, which represents introduction of a new behavior.
+
+## Costing
+The following labels are used to cost the issues in terms of how big or small the work involved is
+
+#### cost: 0
+Almost no time is required to complete the work. These are usually tracking issues.
+
+#### cost: XS
+The work involved will take up to half a day
+
+#### cost: S
+The work required to complete the issue will take up to two days
+
+#### cost: M
+The work required to complete the issue will take from 3-5 days
+
+#### cost: L
+The work required to complete the issue will take from 4-10 days
+
+#### cost: XL
+The work required to complete the issue will take more than 10 days to complete.
 
