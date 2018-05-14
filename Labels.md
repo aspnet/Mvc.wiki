@@ -6,11 +6,17 @@ The following labels represent the state workflow of an issue:
 #### Investigate
 Assigned to the issues which require investigation, and it's not clear how the team will proceed further. State of the issue will potentially be clarified after the investigation is done.
 
+#### super-triage
+Applied to issues which require wider discussions before a decision can be made regarding next steps
+
 #### by design
 Applied to the issues to indicate that the observed behavior is actually intentional. Hence the behavior is by-design.
 
 #### 1 - Ready
 Indicates that all the necessary information about how to proceed further has been collected, and the issue is ready to be handled.
+
+#### needs design
+Indicates that a design for the solution is required
 
 #### blocked
 Applied to an issue when something else is pending to be ready for this work, and that's not the case.
@@ -20,6 +26,9 @@ This label is used to replace an already applied `1 - Ready` label. Applied as s
 
 #### 3 - Done
 Applied, when the pending work represented by the issue is completed. This label replaces `2 - Working` label, if such was applied to the issue.
+
+#### no repro
+Applied to an issue which describes a bug, which the team couldn't reproduce. These issues will usually be closed.
 
 ## Impact related
 
@@ -34,7 +43,13 @@ Indicates an issue, which represents an incorrect behavior of the framework.
 #### enhancement
 Indicates an issue, which represents introduction of a new behavior.
 
-#### discussion
+#### feature
+Indicates a relatively big chunk of work to introduce a feature
+
+#### feature-...
+Indicates an internal area of the framework, which the issue is going to have impact on
+
+####  discussion
 Indicates that the issue represents a discussion around certain topic, usually aimed to make certain decision
 
 #### docs
@@ -45,6 +60,9 @@ Applied to issues, which represent same work as some other issue already does.
 
 #### external
 Indicates, that the cause for the observed behavior is not related to the code in this repository and is because of some other factor.
+
+#### Mapped to BigRock
+Indicates an issue which is directly mapped with planning work
 
 ## Costing
 The following labels are used to cost the issues in terms of how big or small the work involved is
@@ -67,3 +85,16 @@ The work required to complete the issue will take from 4-10 days
 #### cost: XL
 The work required to complete the issue will take more than 10 days to complete.
 
+## Prioritization
+
+#### PRI: 0 - Critical
+Blocks a critical product path. Must be handled immediately
+
+#### PRI: 1- Required
+Must be handled in a reasonable time
+
+#### PRI: 2 - Preferred
+Preferably should be handled during the milestone.
+
+#### PRI: 3 - Optional
+Represents a low-priority issue. Handle if time allows.
