@@ -1,7 +1,8 @@
-A variety of labels is used in this repo to represent different states and concepts related to the issue they're assigned to. The list below explains those:
+A variety of labels is used in this repo to represent different states and concepts related to the issue they're assigned to. There are several sets of labels, which are used to describe an issue, it's complexity and state it is in.
+The list below details out all those sets and the labels in them:
 
 ## State management
-The following labels represent the state workflow of an issue:
+The following labels represent all the states of an issue during its lifecycle:
 
 #### Investigate
 Assigned to the issues which require investigation, and it's not clear how the team will proceed further. State of the issue will potentially be clarified after the investigation is done.
