@@ -68,6 +68,9 @@ Indicates, that the cause for the observed behavior is not related to the code i
 #### Mapped to BigRock
 Indicates an issue which is directly mapped with planning work
 
+### Feedback
+Indicates feedback regarding a specific area of the framework
+
 ## Costing
 The following labels are used to cost the issues in terms of how big or small the work involved is
 
