@@ -19,6 +19,9 @@ Indicates that all the necessary information about how to proceed further has be
 #### up-for-grabs
 Issues with this label are available for the community members to handle.
 
+#### needs spec
+Indicates that a spec defining user experience is required
+
 #### needs design
 Indicates that a design for the solution is required
 
